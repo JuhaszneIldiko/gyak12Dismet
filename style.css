@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3em;
+}
+
+.item{
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+img{
+    width: 50%;
+}
+
+ul{
+    width: 100vw;
+    display: flex;
+    justify-content: space-around;
+    background-color: aquamarine;
+    font-size: 2.5rem;
+    /* em- szülő elem alap méretéhez viszonyít */
+    /* rem - gyökér elem méretéhez viszonyít*/
+    padding: 0.5em;
+    
+}
+
+li{
+    list-style: none;
+    
+}
